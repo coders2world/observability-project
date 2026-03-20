@@ -10,7 +10,7 @@ services:
     networks:
       - monitoring
 
-  # 2. Prometheus — Metrics collector
+  
   prometheus:
     image: prom/prometheus:latest
     volumes:
@@ -20,7 +20,7 @@ services:
     networks:
       - monitoring
 
-  # 3. Loki — Log database
+ 
   loki:
     image: grafana/loki:2.9.0
     volumes:
@@ -38,7 +38,7 @@ services:
     networks:
       - monitoring
 
-  # 5. Jaeger — Request tracer
+  
   jaeger:
     image: jaegertracing/all-in-one:latest
     ports:
