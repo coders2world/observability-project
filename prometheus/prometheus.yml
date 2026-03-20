@@ -1,0 +1,7 @@
+global:
+  scrape_interval: 5s   # Har 5 second mein app se metrics lo
+
+scrape_configs:
+  - job_name: 'nodejs-app'
+    static_configs:
+      - targets: ['app:3000']   # 'app' = docker-compose ka service name
